@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <img class="firstimg" src="logo.png" alt="image" />
+    <a href="../index.html"><button id="btnn1">Home</button></a>
+
+    <h1 class="log">Login</h1>
+    <img class="secondimg" src="second.png" alt="image" />
+    <div class="box">
+      <form>
+        <br />
+        <label for="email">Email Address</label><br /><br />
+        <input
+          id="inp1"
+          class="input"
+          type="email"
+          placeholder="Email Address"
+          required
+        />
+        <br /><br />
+        <label for="password">Password</label><br /><br />
+        <input
+          id="inp2"
+          class="input"
+          type="password"
+          placeholder="Password"
+          required
+        />
+        <p class="forget">Forget Password?</p>
+        <br /><br />
+        <label> <input type="checkbox" /> Remember Me </label><br /><br />
+        <button class="btn1" onclick="Clickme()" type="button">Login</button
+        ><br /><br />
+        <p class="lastpara">
+          Don't have an account?<br /><br /><a
+            class="link"
+            type="register"
+            href="../Registration/reg.html"
+            >Register</a
+          >
+        </p>
+      </form>
+    </div>
+    <script src="login.js"></script>
+  </body>
+</html>

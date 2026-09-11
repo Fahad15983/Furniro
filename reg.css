@@ -1,0 +1,96 @@
+body {
+  margin: 0px;
+}
+.secondimg {
+  height: 110vh;
+  width: 1255px;
+}
+.firstimg {
+  position: absolute;
+  left: 540px;
+  height: 50px;
+}
+.reg {
+  position: absolute;
+  left: 500px;
+  top: 50px;
+  font-family: "Poppins", sans-serif;
+}
+.box {
+  background-color: rgba(255, 255, 255, 0.8);
+  width: 300px;
+  height: 500px;
+  padding-left: 40px;
+  padding-top: 10px;
+  align-items: center;
+  border-radius: 10px;
+  position: absolute;
+  top: 120px;
+  left: 480px;
+}
+.input {
+  width: 250px;
+  border-radius: 5px;
+  border: none;
+  height: 30px;
+  background-color: #c0c0c0;
+  border: 1px solid #d8d8d8;
+}
+.btn1 {
+  width: 250px;
+  background-color: #8b5e3c;
+  height: 30px;
+  color: white;
+  margin: 0px;
+  border: none;
+  border-radius: 5px;
+}
+.lastpara {
+  text-align: center;
+  position: relative;
+  right: 20px;
+}
+.link {
+  text-decoration: none;
+  color: #8b5e3c;
+}
+/* Make everything scale for smaller screens */
+@media (max-width: 768px) {
+  .firstimg {
+    left: 50%;
+    transform: translateX(-50%);
+    height: 40px;
+  }
+
+  .reg {
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+  }
+
+  .secondimg {
+    width: 100%;
+    height: auto;
+  }
+
+  .box {
+    width: 90% !important;
+    left: 50% !important;
+    transform: translateX(-50%);
+    top: 150px !important;
+    height: auto !important;
+    padding: 20px !important;
+  }
+
+  .input {
+    width: 100% !important;
+  }
+
+  .btn1 {
+    width: 100% !important;
+  }
+
+  .lastpara {
+    right: 0 !important;
+  }
+}
